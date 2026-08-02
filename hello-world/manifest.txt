@@ -1,0 +1,6 @@
+Execute at/: code/app.bin
+Window name/: hello-world
+Language/: bin
+Version/: 0.1
+Description/: A trpc-built TRP program
+mark executable/
