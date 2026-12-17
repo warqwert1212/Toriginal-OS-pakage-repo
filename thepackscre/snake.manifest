@@ -1,0 +1,8 @@
+Execute at/: snake.bin
+Window name/: Snake
+Icon/: /system/gui/icons/win7/imageres/ICON14_1.ico
+Language/: bin
+Version/: 1.0
+Description/: Classic snake game
+Appstat/: gui
+mark executable/

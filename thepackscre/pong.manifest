@@ -1,0 +1,8 @@
+Execute at/: pong.bin
+Window name/: Pong
+Icon/: /system/gui/icons/win7/imageres/ICON14_1.ico
+Language/: bin
+Version/: 1.0
+Description/: Classic paddle game
+Appstat/: gui
+mark executable/

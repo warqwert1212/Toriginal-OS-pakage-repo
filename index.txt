@@ -1,1 +1,9 @@
+breakout 1590baad1cb42d6a6ddc136d11f439534bfeb8ef7181e60b772d491068af86fd pkgs/breakout.trp v=1.0 d=Break_all_the_bricks sz=7100
+connect4 7da2476c34ceefe5c12a4f91093b8fdbe12c58045a765434477e496826fbbfc3 pkgs/connect4.trp v=1.0 d=Beat_the_computer_at_four_in_a_row sz=7982
+freedoom 8c38d5c9535f056ecba4888e1e303d82df40d1667489d1f44723d3d2351154c3 pkgs/freedoom.trp eae31db9edcb8c18ad58570865b9359dfb2132ae5bbbac8f73d69b409ba95bd7 v=1.2 d=First-person_shooter_doomgeneric_engine,_Freedoom_data sz=378062
+game2048 46b8267c595637c65e5a0cb864957b6e6a9278b3407c8410da064d5caafa1f44 pkgs/game2048.trp v=1.0 d=Slide_and_merge_the_tiles sz=7997
 hello-world af345ecef9872849bb44943e3015782e96b0e9b1473f4caf19d3e07ddaea46c1 pkgs/hello-world.trp
+minesweeper c16a144e5534637723801c966516916290725770a0d3119936e847906d8b2a5e pkgs/minesweeper.trp v=1.0 d=Find_the_mines sz=10428
+pong e7608d218d7186d8f073931874a4541564130b7fd9c1f7b1dcc1073647f94bc6 pkgs/pong.trp v=1.0 d=Classic_paddle_game sz=6899
+snake 47c1a13dbb4d1e8534405b1a97513d6c66b1d89e3ed9f65b7a08e515a5bfbf9d pkgs/snake.trp v=1.0 d=Classic_snake_game sz=7732
+tetris 9f25e132c71e77493c2ee95282cfecbaae608809600e305e58ad68b9905b1543 pkgs/tetris.trp v=1.0 d=Stack_the_falling_blocks sz=8572

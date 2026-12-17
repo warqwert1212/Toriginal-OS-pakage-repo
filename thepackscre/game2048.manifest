@@ -1,0 +1,8 @@
+Execute at/: game2048.bin
+Window name/: 2048
+Icon/: /system/gui/icons/win7/imageres/ICON14_1.ico
+Language/: bin
+Version/: 1.0
+Description/: Slide and merge the tiles
+Appstat/: gui
+mark executable/

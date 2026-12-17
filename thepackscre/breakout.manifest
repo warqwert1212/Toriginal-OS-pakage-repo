@@ -1,0 +1,8 @@
+Execute at/: breakout.bin
+Window name/: Breakout
+Icon/: /system/gui/icons/win7/imageres/ICON14_1.ico
+Language/: bin
+Version/: 1.0
+Description/: Break all the bricks
+Appstat/: gui
+mark executable/

@@ -1,0 +1,8 @@
+Execute at/: minesweeper.bin
+Window name/: Minesweeper
+Icon/: /system/gui/icons/win7/imageres/ICON14_1.ico
+Language/: bin
+Version/: 1.0
+Description/: Find the mines
+Appstat/: gui
+mark executable/

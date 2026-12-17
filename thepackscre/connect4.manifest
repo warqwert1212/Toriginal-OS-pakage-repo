@@ -1,0 +1,8 @@
+Execute at/: connect4.bin
+Window name/: Connect Four
+Icon/: /system/gui/icons/win7/imageres/ICON14_1.ico
+Language/: bin
+Version/: 1.0
+Description/: Beat the computer at four in a row
+Appstat/: gui
+mark executable/
